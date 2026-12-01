@@ -1,0 +1,2 @@
+lam_per_s,mu_per_s_per_cpu,n,mtbf_h,mttr_h,deadline_s
+8,5,2,1488,7,0.5
